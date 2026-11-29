@@ -1,0 +1,43 @@
+floor: 4
+room: 2
+energy: 98
+time: 48
+score: 0
+emergency_trips: 3
+inventory: % $
+objective_0: no
+objective_1: no
+objective_2: no
+objective_3: no
+objective_4: no
+objective_5: no
+objective_6: no
+objective_7: no
+objective_8: no
+objective_9: no
+objective_10: no
+objective_11: no
+objective_12: no
+objective_13: no
+objective_14: no
+objective_15: no
+room_1_1: none
+room_1_2: <
+room_1_3: none
+room_1_4: ) )
+room_2_1: none
+room_2_2: none
+room_2_3: \
+room_2_4: none
+room_3_1: none
+room_3_2: 4 *
+room_3_3: ~
+room_3_4: ; (
+room_4_1: !
+room_4_2: none
+room_4_3: 2
+room_4_4: none
+room_5_1: 7 ^
+room_5_2: none
+room_5_3: @
+room_5_4: &

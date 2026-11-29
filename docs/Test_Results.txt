@@ -1,0 +1,50 @@
+BUILD: OK (0 warnings, 0 errors)
+PASS  Victory with full score
+PASS  Victory resources (Energy 69, Time 1)
+PASS  Summary says VICTORY
+PASS  Score check OK in audit
+PASS  Emergency Lift 2 trips used
+PASS  Lift 2 repaired (fuse + pass)
+PASS  Wrong cabinet code is rejected
+PASS  Rejected commands cost nothing (same end)
+PASS  Audit counts 2 rejected commands
+PASS  Start F4-R1: full 520 victory
+PASS  Start F5-R1: full 520 victory
+PASS  Start F5R2: victory without Fuse/Pass (480)
+PASS  Start F5R2: summary says VICTORY
+PASS  Start F5R3: victory without Fuse/Pass (480)
+PASS  Start F5R3: summary says VICTORY
+PASS  Start F5R4: victory without Fuse/Pass (480)
+PASS  Start F5R4: summary says VICTORY
+PASS  Bad floor/room rejected
+PASS  Bad move syntax rejected
+PASS  Unknown command rejected
+PASS  No direct passage rejected
+PASS  Item not in room rejected
+PASS  Using item not carried rejected
+PASS  Cabinet only works in F5-R1
+PASS  Locked door needs Master Key
+PASS  Defeat when Time reaches 0
+PASS  Summary says DEFEAT
+PASS  Defeat when Energy reaches 0
+PASS  Summary says Energy DEFEAT
+PASS  Emergency trip 1 (2 left)
+PASS  Emergency trip 3 (0 left)
+PASS  4th Lift 2 trip rejected
+PASS  Observation Token gives +15 Time (50->65)
+PASS  Energy never goes above 100
+PASS  Only two Energy Packs exist
+PASS  Cabinet needs all 3 clues
+PASS  Clue digit 7 found by inspection
+PASS  Save works
+PASS  Load restores the saved state
+PASS  Resume in a new run (inventory kept)
+PASS  Passenger rescued after resume
+PASS  Corrupted save file is refused
+PASS  Determinism: 3 runs give identical console output
+PASS  Determinism: 3 runs give identical game_summary.txt
+342c35f15fed3905dc7e4e5d4889b32a  /tmp/lt_detsum1.txt
+342c35f15fed3905dc7e4e5d4889b32a  /tmp/lt_detsum2.txt
+342c35f15fed3905dc7e4e5d4889b32a  /tmp/lt_detsum3.txt
+
+RESULT: 44 passed, 0 failed

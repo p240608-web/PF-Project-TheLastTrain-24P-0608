@@ -1,0 +1,9 @@
+1
+4 2
+collect medkit
+collect card
+save
+move 4 1
+move 5 1
+load
+quit

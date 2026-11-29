@@ -15,4 +15,10 @@ void renderRoomDetails(int floor, int room,
 void renderAsciiBuilding(int playerFloor, int playerRoom);
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES]);
 
+// ---- Extra screens ----
+// The map needs the door/window layout read from building.txt; call this once after loading it.
+void setViewerConnections(const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]);
+void renderLiftStatus(const bool objectives[NUM_OBJECTIVES], int emergencyTripsLeft);
+void renderCommandHelp(bool fullHelp);       // false = one short line, true = full list
+
 #endif // VIEWER_IFACE_H

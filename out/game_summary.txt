@@ -1,0 +1,42 @@
+===========================================
+ THE LAST TRAIN - MISSION SUMMARY
+===========================================
+
+Result            : SESSION ENDED BY THE PLAYER - mission not finished.
+Final score       : 0 / 520
+Energy remaining  : 100 / 100
+Time remaining    : 50 / 100
+Final location    : F1-R2 Reception
+Emergency Lift 2 trips used : 0 of 3 (left: 0)
+Inventory         : (empty)
+
+Objectives
+----------
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Security Cabinet unlocked
+[ ] Train Key obtained
+[ ] Fuse collected
+[ ] Fuse installed (F3-R4)
+[ ] Lift Pass collected
+[ ] Lift 2 repaired (Fuse+Pass)
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared and boarded
+[ ] Mission victory
+[ ] Mission failed
+
+Session audit
+-------------
+Commands typed   : 1
+Accepted         : 1
+Rejected (free)  : 0
+Score check (objectives vs score) : OK
+
+Command log
+-----------
+Step  Command                           Accepted    Energy    Time   Score
+1     quit                              yes            100      50       0

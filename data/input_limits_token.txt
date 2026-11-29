@@ -1,0 +1,5 @@
+1
+5 4
+collect token
+move 4 4
+quit

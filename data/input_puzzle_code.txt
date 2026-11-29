@@ -1,0 +1,8 @@
+1
+5 1
+unlock 427
+inspect
+unlock 111
+unlock 427
+collect trainkey
+quit

@@ -24,4 +24,15 @@ void writeGameSummaryReport(const char* filename,
                             int score, int remainingEnergy, int remainingTime,
                             const bool objectives[NUM_OBJECTIVES], bool victory);
 
+// ---- Session audit (dynamic array of AuditEntry, grows with new[] / delete[]) ----
+bool auditLogInit();                                  // allocate the first block
+void auditLogRecord(const char* commandText, bool accepted, int energy, int time, int score);
+void auditLogFree();                                  // release the memory (safe to call twice)
+int  auditLogCount();                                 // how many commands were recorded
+
+// Extra facts for the summary (final room, inventory, trips) - set just before writing it.
+void setSummaryContext(int floor, int room,
+                       const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
+                       int emergencyTripsLeft);
+
 #endif // LOGGER_H

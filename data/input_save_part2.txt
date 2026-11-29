@@ -1,0 +1,5 @@
+2
+inventory
+move 4 1
+use medkit
+quit
