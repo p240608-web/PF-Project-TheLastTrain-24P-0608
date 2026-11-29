@@ -1,0 +1,7 @@
+last_train
+last_train.exe
+*.o
+.DS_Store
+__MACOSX/
+~$*
+build/
